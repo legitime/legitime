@@ -1,5 +1,7 @@
 <div align="center">
 
+![Building useful AI products — Kruno Sulić and Cliprise](assets/profile-header.svg)
+
 # Kruno Sulić
 
 ### Founder · AI Product Builder · SaaS Entrepreneur
@@ -33,6 +35,22 @@ A creative workspace for AI-generated images, videos and audio. Cliprise brings 
 | [Model Catalog](https://www.cliprise.app/models) | Available AI model options |
 | [Developer Resources](https://www.cliprise.app/developers) | Media-generation API and integration documentation |
 | [Launch Cliprise](https://app.cliprise.app/) | The creative workspace |
+
+## Featured public library: creative production
+
+[**Explore the Cliprise AI Image & Video Workflows library →**](https://github.com/cliprise/cliprise-ai-workflows)
+
+A practical collection for creators and developers, including model-agnostic production guides, copyable prompts, reusable planning templates and a local generation-cost calculator. It connects AI experimentation to repeatable, reviewable deliverables.
+
+| Start with | Use it to |
+| :--- | :--- |
+| [Video production workflow](https://github.com/cliprise/cliprise-ai-workflows/blob/main/workflows/ai-video-workflow.md) | Plan a short film from brief to export |
+| [Image-to-video workflow](https://github.com/cliprise/cliprise-ai-workflows/blob/main/workflows/image-to-video.md) | Animate an approved reference image |
+| [Prompt library](https://github.com/cliprise/cliprise-ai-workflows/tree/main/prompts) | Find original image, motion and repair prompts |
+| [Model evaluation](https://github.com/cliprise/cliprise-ai-workflows/blob/main/notes/model-comparisons.md) | Compare output quality and accepted-asset economics |
+| [Media automation](https://github.com/cliprise/cliprise-ai-workflows/tree/main/developers) | Design asynchronous and batch generation pipelines |
+
+The library is maintained by Cliprise; examples are clearly identified as illustrative where not independently tested.
 
 ## Public resources for creators and developers
 
